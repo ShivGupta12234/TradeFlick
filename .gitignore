@@ -1,0 +1,12 @@
+.env
+.env
+*.env
+node_modules/
+.env.local
+# .gitignore (minimum)
+.env
+*.env
+node_modules/
+dist/
+build/
+.DS_Store
